@@ -10,8 +10,8 @@ Menganalisa ... the look ecommerce
 
 Sumber: 
 
-Dataset: bigquery-public-data.thelook_ecommerce
-Table: orders, users, products, order_items
+1. Dataset: bigquery-public-data.thelook_ecommerce
+2. Table: orders, users, products, order_items
 
 **TOOLS**
 
